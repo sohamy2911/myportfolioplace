@@ -1,0 +1,138 @@
+HTML + CSS + JS Resume Webpage Example
+Html&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+
+&lt;head&gt;
+&lt;meta charset=&quot;UTF-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+&lt;title&gt;My Resume&lt;/title&gt;
+&lt;style&gt;
+body {
+font-family: &#39;Segoe UI&#39;, sans-serif;
+margin: 0;
+background: #f4f4f4;
+color: #333;
+line-height: 1.6;
+}
+header {
+background: linear-gradient(135deg, #4a90e2, #007acc);
+color: lightgreen;
+padding: 20px;
+text-align: center;
+}
+header h1 {
+margin: 0;
+font-size: 2.5em;
+}
+header p {
+font-size: 1.2em;
+}
+main {
+max-width: 900px;
+margin: auto;
+padding: 20px;
+
+background: white;
+box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+section {
+margin-bottom: 20px;
+}
+h2 {
+border-bottom: 2px solid #007acc;
+padding-bottom: 5px;
+margin-bottom: 10px;
+color: #007acc;
+}
+ul {
+list-style: none;
+padding: 0;
+}
+ul li {
+padding: 5px 0;
+}
+.skills span {
+display: inline-block;
+background: #e0f0ff;
+color: #007acc;
+padding: 5px 10px;
+margin: 5px;
+border-radius: 5px;
+font-size: 0.9em;
+}
+footer {
+
+text-align: center;
+padding: 15px;
+background: #007acc;
+color: white;
+margin-top: 20px;
+}
+/* Hover effect for interactivity */
+section:hover {
+background: #f9f9f9;
+transition: background 0.3s ease;
+}
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+&lt;header&gt;
+&lt;h1&gt;John Doe&lt;/h1&gt;
+&lt;p&gt;Web Developer | Designer | Problem Solver&lt;/p&gt;
+&lt;/header&gt;
+
+&lt;main&gt;
+&lt;section&gt;
+&lt;h2&gt;Personal Details&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Email:&lt;/strong&gt; john.doe@example.com&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Phone:&lt;/strong&gt; +91 9876543210&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Mumbai, India&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+
+&lt;section&gt;
+&lt;h2&gt;Education&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;B.Tech in Computer Science&lt;/strong&gt; - XYZ University (2018 -
+2022)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Higher Secondary&lt;/strong&gt; - ABC School (2016 - 2018)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+
+&lt;section class=&quot;skills&quot;&gt;
+&lt;h2&gt;Skills&lt;/h2&gt;
+&lt;span&gt;HTML5&lt;/span&gt;
+&lt;span&gt;CSS3&lt;/span&gt;
+&lt;span&gt;JavaScript&lt;/span&gt;
+&lt;span&gt;React&lt;/span&gt;
+&lt;span&gt;Node.js&lt;/span&gt;
+&lt;/section&gt;
+
+&lt;section&gt;
+&lt;h2&gt;Experience&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Frontend Developer&lt;/strong&gt; - TechCorp (2022 - Present)&lt;/li&gt;
+&lt;li&gt;Developed responsive websites and optimized UI performance.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+
+&lt;section&gt;
+&lt;h2&gt;Contact&lt;/h2&gt;
+
+&lt;form id=&quot;contactForm&quot;&gt;
+&lt;input type=&quot;text&quot; placeholder=&quot;Your Name&quot; required
+style=&quot;width:100%;padding:10px;margin-bottom:10px;&quot;&gt;
+&lt;input type=&quot;email&quot; placeholder=&quot;Your Email&quot; required
+style=&quot;width:100%;padding:10px;margin-bottom:10px;&quot;&gt;
+&lt;textarea placeholder=&quot;Your Message&quot; required
+style=&quot;width:100%;padding:10px;margin-bottom:10px;&quot;&gt;&lt;/textarea&gt;
+&lt;button type=&quot;submit&quot; style=&quot;background:#007acc;color:white;padding:10px
+20px;border:none;cursor:pointer;&quot;&gt;Send&lt;/button&gt;
+&lt;/form&gt;
+&lt;/section&gt;
+&lt;/main&gt;
+
+&lt;footer&gt;
+&amp;copy; 2025
